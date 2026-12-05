@@ -220,7 +220,7 @@ footer p { font-size:.78rem; }
 .modal-box p.modal-sub { font-size:.82rem; color:var(--muted); margin-bottom:1.75rem; }
 
 /* REVEAL */
-.reveal { opacity:0; transform:translateY(28px); transition:opacity .65s ease, transform .65s ease; }
+.reveal { opacity:1; transform:none; }
 .reveal.visible { opacity:1; transform:none; }
 
 /* ANIMATIONS */
@@ -232,7 +232,11 @@ footer p { font-size:.78rem; }
 @keyframes wobble { 0%,100%{transform:rotate(0)} 25%{transform:rotate(-8deg)} 75%{transform:rotate(8deg)} }
 @keyframes hop { 0%,100%{transform:translateY(0) rotate(0)} 50%{transform:translateY(-9px) rotate(-8deg)} }
 
+a:focus-visible, button:focus-visible { outline:3px solid var(--rose-dk); outline-offset:4px; }
+html { scroll-padding-top:120px; }
 @media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation:none !important; transition:none !important; scroll-behavior:auto !important; }
+  .hero-photo-wrapper, .hero-seeking, .hero-name, .hero-role, .hero-desc, .hero-cta { opacity:1 !important; transform:none !important; }
   .crewmate, .fun-card:hover .crewmate, .fun-card:hover .chess-piece { animation:none; }
   .fun-card:hover .crosshair { transform:none; }
 }
@@ -240,7 +244,14 @@ footer p { font-size:.78rem; }
 /* RESPONSIVE */
 @media(max-width:820px){
   nav{padding:1rem 1.5rem;}
-  .nav-links{display:none;}
+  nav{flex-wrap:wrap;gap:.75rem;}
+  .nav-links{display:flex;flex:1 1 100%;max-width:100%;overflow-x:auto;gap:1rem;padding:.4rem 0;white-space:nowrap;order:2;}
+  #hero{padding:155px 1.25rem 3rem;}
+  .proj-card{min-width:0;}
+  .proj-body{min-width:0;}
+  .proj-tags{flex-wrap:wrap;}
+  .tag{white-space:normal;}
+  .contact-item{overflow-wrap:anywhere;}
   .about-grid{grid-template-columns:1fr;gap:2.5rem;}
   .contact-wrapper{grid-template-columns:1fr;padding:2rem;gap:2.5rem;}
   .form-row{grid-template-columns:1fr;}
