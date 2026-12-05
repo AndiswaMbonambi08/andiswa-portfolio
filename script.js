@@ -1,19 +1,60 @@
-const obs = new IntersectionObserver(entries => {
-  entries.forEach((en, i) => {
-    if (en.isIntersecting) {
-      en.target.style.transitionDelay = (i * 0.06) + 's';
-      en.target.classList.add('visible');
-      obs.unobserve(en.target);
+"use strict";
+
+const menuButton = document.querySelector(".menu-toggle");
+const navigationLinks = document.getElementById("nav-links");
+const mobileQuery = window.matchMedia("(max-width: 760px)");
+
+if (menuButton && navigationLinks) {
+  function setMenuOpen(isOpen) {
+    menuButton.setAttribute("aria-expanded", String(isOpen));
+    menuButton.textContent = isOpen ? "Close menu" : "Menu";
+    navigationLinks.hidden = !isOpen;
+  }
+
+  function updateNavigation() {
+    if (mobileQuery.matches) {
+      menuButton.hidden = false;
+      setMenuOpen(false);
+    } else {
+      menuButton.hidden = true;
+      navigationLinks.hidden = false;
+      menuButton.setAttribute("aria-expanded", "false");
+      menuButton.textContent = "Menu";
+    }
+  }
+
+  menuButton.addEventListener("click", () => {
+    const isOpen = menuButton.getAttribute("aria-expanded") === "true";
+    setMenuOpen(!isOpen);
+  });
+
+  navigationLinks.addEventListener("click", (event) => {
+    if (!(event.target instanceof Element)) return;
+
+    const link = event.target.closest("a");
+
+    if (link && mobileQuery.matches) {
+      setMenuOpen(false);
     }
   });
-}, { threshold: 0.1 });
-document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
-window.addEventListener('scroll', () => {
-  document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 40);
-});
-document.querySelectorAll('a[href^="#"]').forEach(a => {
-  a.addEventListener('click', e => {
-    const t = document.querySelector(a.getAttribute('href'));
-    if (t) { e.preventDefault(); t.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+
+  document.addEventListener("keydown", (event) => {
+    const isOpen = menuButton.getAttribute("aria-expanded") === "true";
+
+    if (event.key === "Escape" && mobileQuery.matches && isOpen) {
+      setMenuOpen(false);
+      menuButton.focus();
+    }
   });
-});
+
+  mobileQuery.addEventListener("change", updateNavigation);
+  updateNavigation();
+}
+
+/*
+  The contact form uses its normal HTML POST to Formspree.
+  No success message is displayed before the service responds.
+
+  Navigation remains visible if JavaScript is unavailable.
+  Page content does not depend on JavaScript or animations to appear.
+*/
