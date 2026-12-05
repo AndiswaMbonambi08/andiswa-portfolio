@@ -1,354 +1,543 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta property="og:title" content="Andiswa Mbonambi — Software Developer Trainee" />
-<meta property="og:description" content="Portfolio showcasing projects in C#, Python, ASP.NET, and cloud computing." />
-<meta property="og:image" content="https://andiswambonambi08.github.io/andiswa-portfolio/images/preview-image.jpg" />
-<meta property="og:url" content="https://andiswambonambi08.github.io/andiswa-portfolio" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
 
+  <title>Andiswa Mbonambi | Software Developer Trainee</title>
+  <meta
+    name="description"
+    content="Andiswa Mbonambi's software development portfolio. IT Diploma student at CUT and Software Developer Trainee exploring C#, ASP.NET Core, Laravel and Flutter."
+  >
 
-<title>Andiswa Mbonambi — Software Developer Trainee</title>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,600&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+  <meta property="og:title" content="Andiswa Mbonambi | Developer Portfolio">
+  <meta
+    property="og:description"
+    content="Explore my software projects, practical experience and learning journey."
+  >
+  <meta
+    property="og:image"
+    content="https://andiswambonambi08.github.io/andiswa-portfolio/images/preview-image.jpg"
+  >
+  <meta
+    property="og:url"
+    content="https://andiswambonambi08.github.io/andiswa-portfolio/"
+  >
+  <meta property="og:type" content="website">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
+
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-<nav id="navbar">
-  
-  <ul class="nav-links">
-    <li><a href="#about">About</a></li>
-    <li><a href="#experience">Experience</a></li>
-    <li><a href="#development">Development</a></li>
-    <li><a href="#projects">Projects</a></li>
-    <li><a href="#certifications">Certifications</a></li>
-    <li><a href="#fun">Off the Clock</a></li>
-    <li><a href="#contact">Contact</a></li>
-  </ul>
-  <a href="#contact" class="nav-badge">Hire Me</a>
-</nav>
+  <header class="site-header">
+    <nav class="navigation container" aria-label="Main navigation">
+      <a class="wordmark" href="#home" aria-label="Andiswa, home">
+        Andiswa<span>.</span>
+      </a>
 
-<!-- HERO -->
-<section id="hero">
-  <div class="hero-photo-wrapper">
-    <div class="hero-photo">
-      <img id="photo-img" src="images/IMG_20260103_015925.jpg" alt="Andiswa Mbonambi">
-    </div>
-  </div>
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="nav-links"
+        hidden
+      >
+        Menu
+      </button>
 
-  <div class="hero-seeking">Seeking Software Development Internships</div>
+      <ul id="nav-links" class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#development">Development</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
 
-  <h1 class="hero-name">Andiswa<br><em>Mbonambi.</em></h1>
+  <main id="main">
+    <section id="home" class="hero">
+      <div class="container hero-content">
+        <img
+          class="profile-photo"
+          src="images/IMG_20260103_015925.jpg"
+          alt="Andiswa Mbonambi"
+          width="160"
+          height="160"
+          fetchpriority="high"
+        >
 
-  <p class="hero-role">
-    <strong>Software Developer Trainee</strong> &nbsp;·&nbsp; IT Student at CUT, Free State
-  </p>
+        <p class="availability">Seeking software development internships</p>
 
-  <p class="hero-desc">I’m an IT Diploma student at CUT, completing a four-month software development traineeship at Bitcube. I build projects with C#, ASP.NET Core, PostgreSQL and React, and I’m seeking a software development internship.</p>
+        <h1>Andiswa <em>Mbonambi.</em></h1>
 
-  <div class="hero-cta">
-    <a href="#projects" class="btn-rose">
-      View My Work
-      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-    </a>
-    <a href="#contact" class="btn-ghost">Let's Connect</a>
-  </div>
+        <p class="hero-role">
+          Software Developer Trainee · IT Diploma Student
+        </p>
 
+        <p class="hero-description">
+          I’m based in Bloemfontein and completing a four-month
+          software development traineeship at Bitcube. I build projects
+          with C#, ASP.NET Core, PostgreSQL and React, and I’m looking
+          for an internship where I can contribute and keep learning.
+        </p>
 
-</section>
+        <div class="button-group">
+          <a class="button button-primary" href="#projects">Explore my work</a>
+          <a class="button button-secondary" href="#contact">Let’s connect</a>
+        </div>
 
-<!-- ABOUT -->
-<section id="about">
-  <div class="container">
-    <div class="about-grid">
-
-      <div class="reveal">
-        <h2 class="sec-title"> <em>Software Developer</em></h2>
-        <div class="about-text"><p>I’m Andiswa, based in Bloemfontein and studying towards a Diploma in Information Technology at the Central University of Technology, with graduation expected in 2027.</p><p>My focus is backend and full-stack development with C# and ASP.NET Core. My projects also explore Laravel, React and Flutter. I’m interested in permissions, validation, testing and how applications handle failed requests.</p><p>I’m looking for an internship where I can contribute, learn through code review and strengthen my development fundamentals. I’m Microsoft Azure Fundamentals certified.</p></div>
-
-        <div class="about-pills">
-          <span class="pill">Software Development</span>
-          <span class="pill">Azure</span>
-          <span class="pill">C#</span>
-          <span class="pill">TypeScript</span>
-          <span class="pill">Python</span>
-          <span class="pill">SQL</span>
-          <span class="pill">JavaScript</span>
-          <span class="pill">ASP.NET Core 10</span>
-          <span class="pill">ASP.NET Core MVC</span>
-          <span class="pill">Entity Framework Core</span>
-          <span class="pill">React</span>
-          <span class="pill">Flutter</span>
-          <span class="pill">OpenAPI</span>
-          <span class="pill">Scalar</span>
-          <span class="pill">PostgreSQL</span>
-          <span class="pill">SQLite</span>
-          <span class="pill">Docker</span>
-          <span class="pill">Vitest</span>
-          <span class="pill">HTML</span>
-          <span class="pill">CSS</span>
-          <span class="pill">GitHub</span>
-          <span class="pill">GitHub Actions (CI/CD)</span>
+        <div class="social-links">
+          <a href="https://github.com/AndiswaMbonambi08">GitHub</a>
+          <a href="https://www.linkedin.com/in/andiswa-mbonambi">LinkedIn</a>
+          <a href="mailto:andiswambonambi12@gmail.com">Email</a>
         </div>
       </div>
+    </section>
 
-      <div class="reveal">
-        <div class="about-card-grid">
-          <div class="about-card"><div class="val">CUT</div><div class="lbl">Central University of Technology, Free State</div></div>
-          <div class="about-card"><div class="val">Dip.</div><div class="lbl">Information Technology</div></div>
-          <div class="about-card"><div class="val">5</div><div class="lbl">Certifications Completed</div></div>
-          <div class="about-card"><div class="val">1</div><div class="lbl">Certifications in progress</div></div>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- EXPERIENCE -->
-<section id="experience">
-  <div class="container">
-    <div class="reveal" style="text-align:center;">
-      <h2 class="sec-title" style="text-align:center;">Work <em>Experience</em></h2>
-    </div>
-    <div class="timeline">
-
-      <div class="tl-item reveal">
-        <div class="tl-date">Bitcube</div>
-        <div class="tl-role">Software Developer Trainee</div>
-        <div class="tl-org">Aug 2026 – Present · Four-month traineeship</div>
-        <ul class="tl-list"><li>Contribute to API and user-interface features using ASP.NET Core, PostgreSQL and React in an Agile team.</li><li>Investigate bugs, implement fixes and add regression tests.</li><li>Use Git branches and pull requests, incorporate code-review feedback and resolve merge conflicts.</li><li>Work with Docker Compose and GitHub Actions for local development and automated checks.</li><li>Maintain setup instructions and development notes in project READMEs.</li></ul>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- PROFESSIONAL DEVELOPMENT -->
-<section id="development" class="cream">
-  <div class="container">
-    <div class="reveal" style="text-align:center;">
-      <h2 class="sec-title" style="text-align:center;">Professional <em>Development</em></h2>
-    </div>
-    <div class="dev-grid">
-
-      <div class="dev-card reveal">
-        <div class="dev-tag">Hackathon · Jul 2026</div>
-        <div class="dev-title">Multilingual Health QA Hackathon · Zindi &amp; Deep Learning IndabaX South Africa</div>
-        <span class="dev-badge">6th Place</span>
-        <p class="dev-desc">Competed with team BlackJack in a 2-day hackathon building a multilingual model to answer health questions in low-resource African languages, including Akan, Amharic, Luganda and Swahili. Built a TF-IDF retrieval baseline, then fine-tuned a multilingual transformer with language-specific prompting. Placed 6th on the public leaderboard.</p>
-      </div>
-
-      <div class="dev-card reveal">
-        <div class="dev-tag">Competition · Aug 2025</div>
-        <div class="dev-title">University Esports Representative · USSA Provincial Championships</div>
-        <p class="dev-desc">Selected to represent the Central University of Technology at the 2025 USSA Provincial Esports Championships at Hotel Sky in Johannesburg, competing in EA Sports FC against university squads from across South Africa.</p>
-        <ul class="tl-list">
-          <li>Earned a place on the official CUT Female EA Sports FC squad through university try-outs and performance evaluations.</li>
-          <li>Adjusted tactics in real time under high-pressure tournament conditions.</li>
-          <li>Kept up a rigorous practice schedule while managing 2nd-year IT modules and project deadlines.</li>
-        </ul>
-      </div>
-
-      <div class="dev-card reveal">
-        <div class="dev-tag">Hackathon · Feb 2024</div>
-        <div class="dev-title">Queers Code Mangaung Hackathon</div>
-        <p class="dev-desc">Worked in a team at the CUT i-GYM innovation hub to design and prototype an offline-first rural healthcare chatbot that lets isolated farming communities triage symptoms and queue doctor appointments without mobile data. Structured the database with Python and SQLite to cache messages in low-connectivity areas.</p>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- PROJECTS -->
-<section id="projects"><div class="container"><h2 class="sec-title"><em>Projects</em></h2><div class="projects-grid"><article class="proj-card reveal"><div class="proj-thumb"></div><div class="proj-body"><div class="proj-tags"><span class="tag">C# · ASP.NET Core · PostgreSQL · React · Next.js</span></div><h3 class="proj-title">RondiTrack</h3><p class="proj-desc">Stokvel contribution and payout tracking with per-group permissions, duplicate-request handling, scheduled cycle closing and backend integration tests. A development project with documented persistence and deployment limitations.</p><div class="proj-links"><a href="https://github.com/AndiswaMbonambi08/RondiTrack" class="proj-link">View RondiTrack on GitHub</a></div></div></article>
-<article class="proj-card reveal"><div class="proj-body"><div class="proj-tags"><span class="tag">PHP · Laravel · Eloquent · Blade · PHPUnit</span></div><h3 class="proj-title">Helpdesk</h3><p class="proj-desc">A support-ticket application with customer-owned tickets, staff management and internal notes filtered from customer queries. Feature tests cover ticket access, note visibility and staff-only actions.</p><div class="proj-links"><a href="https://github.com/AndiswaMbonambi08/Helpdesk" class="proj-link">View Helpdesk on GitHub</a></div></div></article>
-<article class="proj-card reveal"><div class="proj-body"><div class="proj-tags"><span class="tag">C# · .NET 10 · Minimal APIs · FluentValidation</span></div><h3 class="proj-title">ToolShare</h3><p class="proj-desc">A focused tool-lending API with checkout and return rules, idempotency keys, and service/API tests. Uses in-memory storage and process-local checkout coordination.</p><div class="proj-links"><a href="https://github.com/AndiswaMbonambi08/ToolShare" class="proj-link">View ToolShare on GitHub</a></div></div></article></div><p style="margin-top:1.5rem">For my multilingual health Q&amp;A hackathon team project and result, see <a href="#development">Professional Development</a>. <a href="https://github.com/AndiswaMbonambi08">Browse my other repositories</a>.</p></div></section>
-
-<!-- CERTIFICATIONS -->
-<section id="certifications" class="cream">
-  <div class="container">
-    <div class="reveal" style="text-align:center;">
-      <h2 class="sec-title" style="text-align:center;">Certifications<br></h2>
-    </div>
-    <div class="certs-grid">
-
-      <div class="cert-card reveal">
-        <div class="cert-icon">AZ<br><small style="font-size:.6rem;">900</small></div>
-        <div class="cert-provider">Microsoft Azure</div>
-        <div class="cert-name">AZ-900 — Azure Fundamentals</div>
-        <p class="cert-desc">Foundational cloud concepts, core Azure services, security and pricing. The entry point to the Azure ecosystem and a clear signal of cloud commitment to employers.</p>
-        <span class="cert-chip">Completed</span>
-      </div>
-
-      <div class="cert-card reveal">
-        <div class="cert-icon">IT</div>
-        <div class="cert-provider">Cisco Networking Academy</div>
-        <div class="cert-name">IT Essentials — PC Hardware &amp; Software</div>
-        <p class="cert-desc">Covers hardware, OS basics, networking and troubleshooting. A foundational IT credential.</p>
-        <span class="cert-chip">Completed</span>
-      </div>
-
-      <div class="cert-card reveal">
-        <div class="cert-icon">IT</div>
-        <div class="cert-provider">Cisco Networking Academy</div>
-        <div class="cert-name">Introduction to Data Science</div>
-        <p class="cert-desc">Focuses on data collection, cleaning, visualization, and storytelling. Builds skills in exploratory data analysis and problem‑solving with datasets, preparing for analytics and AI pathways.</p>
-        <span class="cert-chip">Completed</span>
-      </div>
-
-      <div class="cert-card reveal">
-        <div class="cert-icon">Py</div>
-        <div class="cert-provider">freeCodeCamp</div>
-        <div class="cert-name">Python Certification</div>
-        <p class="cert-desc">Building a solid Python foundation data structures, algorithms, scripting and automation. The language powering data science, backend development and cloud tooling.</p>
-        <span class="cert-chip">Completed</span>
-      </div>
-
-      <div class="cert-card reveal">
-        <div class="cert-icon">AI<br><small style="font-size:.6rem;">Skills Fest 2026</small></div>
-        <div class="cert-provider">Microsoft</div>
-        <div class="cert-name">Microsoft AI Skills Fest 2026</div>
-        <p class="cert-desc">Completed learning activities through Microsoft AI Skills Fest 2026 as part of my ongoing AI learning.</p>
-        <span class="cert-chip">Completed</span>
-      </div>
-
-
-      <div class="cert-card reveal">
-        <div class="cert-icon">AI<br><small style="font-size:.6rem;">200</small></div>
-        <div class="cert-provider">Microsoft Azure</div>
-        <div class="cert-name">AI-200 — Azure AI Cloud Developer Associate</div>
-        <p class="cert-desc">Designing, building and implementing AI solutions on Azure, especially backend services, scalable architectures and full lifecycle development.</p>
-        <span class="cert-chip">In Progress</span>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- OFF THE CLOCK -->
-<section id="fun">
-  <div class="container">
-    <div class="reveal" style="text-align:center;">
-      <h2 class="sec-title" style="text-align:center;">Off the <em>Clock</em></h2>
-      <p class="fun-sub">When I'm not coding, I'm usually gaming. Strategy, teamwork and a bit of chaos keep me sharp.</p>
-    </div>
-    <div class="fun-grid">
-
-      <div class="fun-card reveal">
-        <div class="fun-icon">
-          <svg viewBox="0 0 64 72" class="crewmate" aria-hidden="true">
-            <rect x="5" y="30" width="12" height="24" rx="6" fill="#5b73b8"/>
-            <path d="M16 30a16 16 0 0 1 32 0V58H36V50H28V58H16Z" fill="#7590cb"/>
-            <rect x="27" y="22" width="22" height="13" rx="6.5" fill="#d9ecff"/>
-            <rect x="32" y="25" width="9" height="3" rx="1.5" fill="#ffffff"/>
-          </svg>
-        </div>
-        <div class="fun-tag">Among Us</div>
-        <div class="fun-title">Emergency meeting</div>
-        <span class="fun-chip">Teamwork · Reading the room</span>
-      </div>
-
-      <div class="fun-card reveal">
-        <div class="fun-icon">
-          <svg viewBox="0 0 64 64" class="crosshair" aria-hidden="true">
-            <circle cx="32" cy="32" r="18" fill="none" stroke="currentColor" stroke-width="3"/>
-            <line x1="32" y1="4" x2="32" y2="20" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
-            <line x1="32" y1="44" x2="32" y2="60" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
-            <line x1="4" y1="32" x2="20" y2="32" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
-            <line x1="44" y1="32" x2="60" y2="32" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
-            <circle cx="32" cy="32" r="2.5" fill="currentColor"/>
-          </svg>
-        </div>
-        <div class="fun-tag">Call of Duty Mobile</div>
-        <div class="fun-title">Squad up</div>
-        <span class="fun-chip">Quick thinking · Communication</span>
-      </div>
-
-      <div class="fun-card reveal">
-        <div class="chess-strip" aria-hidden="true"></div>
-        <div class="fun-icon">
-          <span class="chess-piece" aria-hidden="true">&#9822;</span>
-        </div>
-        <div class="fun-tag">Chess</div>
-        <div class="fun-title">Think three moves ahead</div>
-        <span class="fun-chip">Planning · Patience</span>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- CONTACT -->
-<section id="contact" class="cream">
-  <div class="container">
-    <div class="contact-wrapper reveal">
-      <div class="contact-left">
-    
-        <h3>Open to grad programs<br>and internships.</h3>
-        <p>I'd love to connect with recruiters, engineers and mentors in the tech space. Whether you have an opportunity, my inbox is open.</p>
+    <section id="about" class="section">
+      <div class="container about-grid">
         <div>
-          <a href="mailto:andiswambonambi12@gmail.com" class="contact-item">
-            <div class="ci-icon"><svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
-            <div><span class="ci-lbl">Email</span>andiswambonambi12@gmail.com</div>
-          </a>
-          <a href="https://www.linkedin.com/in/andiswa-mbonambi" target="_blank" class="contact-item">
-            <div class="ci-icon"><svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></div>
-            <div><span class="ci-lbl">LinkedIn</span>linkedin.com/in/andiswa-mbonambi</div>
-          </a>
-          <a href="https://github.com/AndiswaMbonambi08" target="_blank" class="contact-item">
-            <div class="ci-icon"><svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg></div>
-            <div><span class="ci-lbl">GitHub</span>github.com/AndiswaMbonambi08</div>
-          </a>
-          <div class="contact-item" style="cursor:default;">
-            <div class="ci-icon"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
-            <div><span class="ci-lbl">Location</span>Bloemfontein, Free State, South Africa</div>
+          <p class="eyebrow">A little about me</p>
+          <h2>Building skills.<br><em>Learning by doing.</em></h2>
+
+          <p>
+            I’m studying towards a Diploma in Information Technology
+            at the Central University of Technology, with graduation
+            expected in 2027.
+          </p>
+
+          <p>
+            My main focus is backend and full-stack development with
+            C# and ASP.NET Core. My projects also explore Laravel,
+            React and Flutter.
+          </p>
+
+          <p>
+            I’m interested in how applications handle permissions,
+            validation, duplicate requests and failures. I’m developing
+            these skills through practical projects, testing and feedback.
+          </p>
+        </div>
+
+        <aside class="skills-panel" aria-labelledby="skills-heading">
+          <h3 id="skills-heading">Technologies I work with</h3>
+
+          <dl class="skills-list">
+            <div>
+              <dt>Backend</dt>
+              <dd>C#, ASP.NET Core, Entity Framework Core, Laravel</dd>
+            </div>
+
+            <div>
+              <dt>Frontend and mobile</dt>
+              <dd>TypeScript, React, Next.js, HTML, CSS, Flutter</dd>
+            </div>
+
+            <div>
+              <dt>Data</dt>
+              <dd>PostgreSQL, SQLite, Eloquent</dd>
+            </div>
+
+            <div>
+              <dt>Tools and testing</dt>
+              <dd>
+                Git, GitHub, Docker, GitHub Actions, xUnit,
+                Testcontainers, Vitest, PHPUnit
+              </dd>
+            </div>
+          </dl>
+
+          <p class="small-text">
+            These reflect project and training experience, not a claim
+            of equal proficiency in every technology.
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <section id="experience" class="section section-tinted">
+      <div class="container narrow">
+        <p class="eyebrow">Practical experience</p>
+        <h2>Learning in a <em>team.</em></h2>
+
+        <article class="experience-card">
+          <div class="card-heading">
+            <div>
+              <h3>Software Developer Trainee</h3>
+              <p class="organisation">Bitcube</p>
+            </div>
+            <p class="date">August 2026 – Present</p>
           </div>
+
+          <p class="role-note">Four-month traineeship</p>
+
+          <ul class="detail-list">
+            <li>
+              Contribute to API and user-interface features using
+              ASP.NET Core, PostgreSQL and React in an Agile team.
+            </li>
+            <li>
+              Investigate bugs, implement fixes and add regression tests.
+            </li>
+            <li>
+              Use Git branches and pull requests, incorporate
+              code-review feedback and resolve merge conflicts.
+            </li>
+            <li>
+              Work with Docker Compose and GitHub Actions for local
+              development and automated checks.
+            </li>
+            <li>
+              Maintain project setup instructions and development notes.
+            </li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <p class="eyebrow">Selected work</p>
+        <h2>Projects with <em>purpose.</em></h2>
+
+        <p class="section-intro">
+          Development projects exploring business rules, access control,
+          testing and application state. The repositories document
+          implementation details and outstanding work.
+        </p>
+
+        <div class="project-grid">
+          <article class="project-card">
+            <p class="project-number" aria-hidden="true">01</p>
+            <h3>RondiTrack</h3>
+            <p class="project-type">Full-stack stokvel tracker</p>
+
+            <p>
+              An API and web clients for stokvel memberships,
+              contribution records and payout tracking.
+            </p>
+
+            <ul class="detail-list">
+              <li>Permissions scoped to each stokvel.</li>
+              <li>Duplicate-request handling and transactional payout recording.</li>
+              <li>Scheduled cycle closing and backend integration tests.</li>
+            </ul>
+
+            <p class="project-note">
+              Development project with documented persistence and
+              deployment limitations.
+            </p>
+
+            <ul class="tags" aria-label="RondiTrack technologies">
+              <li>C#</li>
+              <li>ASP.NET Core</li>
+              <li>PostgreSQL</li>
+              <li>React</li>
+              <li>Next.js</li>
+            </ul>
+
+            <a
+              class="project-link"
+              href="https://github.com/AndiswaMbonambi08/RondiTrack"
+            >
+              Explore RondiTrack <span aria-hidden="true">↗</span>
+            </a>
+          </article>
+
+          <article class="project-card">
+            <p class="project-number" aria-hidden="true">02</p>
+            <h3>Helpdesk</h3>
+            <p class="project-type">Support-ticket web application</p>
+
+            <p>
+              A customer and staff support workflow with ticket
+              conversations, assignment, status and priority management.
+            </p>
+
+            <ul class="detail-list">
+              <li>Server-side policies and customer-scoped ticket queries.</li>
+              <li>Internal notes filtered out of customer conversations.</li>
+              <li>Feature tests for permissions and staff-only actions.</li>
+            </ul>
+
+            <p class="project-note">
+              Application-level access controls, not database row-level security.
+            </p>
+
+            <ul class="tags" aria-label="Helpdesk technologies">
+              <li>PHP</li>
+              <li>Laravel</li>
+              <li>Eloquent</li>
+              <li>Blade</li>
+              <li>PHPUnit</li>
+            </ul>
+
+            <a
+              class="project-link"
+              href="https://github.com/AndiswaMbonambi08/Helpdesk"
+            >
+              Explore Helpdesk <span aria-hidden="true">↗</span>
+            </a>
+          </article>
+
+          <article class="project-card">
+            <p class="project-number" aria-hidden="true">03</p>
+            <h3>ToolShare</h3>
+            <p class="project-type">Tool-lending REST API</p>
+
+            <p>
+              A focused backend project modelling tool checkout,
+              returns and completed-loan deletion.
+            </p>
+
+            <ul class="detail-list">
+              <li>Loan availability and return rules.</li>
+              <li>Idempotency keys for repeated checkout requests.</li>
+              <li>Service and API tests, including parallel checkout attempts.</li>
+            </ul>
+
+            <p class="project-note">
+              Uses in-memory storage and process-local checkout coordination.
+            </p>
+
+            <ul class="tags" aria-label="ToolShare technologies">
+              <li>C#</li>
+              <li>.NET 10</li>
+              <li>Minimal APIs</li>
+              <li>FluentValidation</li>
+            </ul>
+
+            <a
+              class="project-link"
+              href="https://github.com/AndiswaMbonambi08/ToolShare"
+            >
+              Explore ToolShare <span aria-hidden="true">↗</span>
+            </a>
+          </article>
+
+          <article class="project-card">
+            <p class="project-number" aria-hidden="true">04</p>
+            <h3>RondiTrack Flutter</h3>
+            <p class="project-type">Mobile client</p>
+
+            <p>
+              A mobile application exploring API integration, session
+              handling, local caching and persistent contribution retry state.
+            </p>
+
+            <ul class="detail-list">
+              <li>Riverpod state management and GoRouter navigation.</li>
+              <li>Drift local persistence and secure refresh-token storage.</li>
+              <li>Unit, widget, routing and architecture test files.</li>
+            </ul>
+
+            <p class="project-note">
+              Mixes API-backed and fake implementations. Payouts remain fake-backed.
+            </p>
+
+            <ul class="tags" aria-label="Flutter project technologies">
+              <li>Dart</li>
+              <li>Flutter</li>
+              <li>Riverpod</li>
+              <li>Dio</li>
+              <li>Drift</li>
+            </ul>
+
+            <a
+              class="project-link"
+              href="https://github.com/AndiswaMbonambi08/RondiTrack-Flutter"
+            >
+              Explore the mobile client <span aria-hidden="true">↗</span>
+            </a>
+          </article>
+        </div>
+
+        <p class="more-projects">
+          <a href="https://github.com/AndiswaMbonambi08">
+            Browse my other repositories →
+          </a>
+        </p>
+      </div>
+    </section>
+
+    <section id="development" class="section section-tinted">
+      <div class="container narrow">
+        <p class="eyebrow">Beyond coursework</p>
+        <h2>Learning through <em>collaboration.</em></h2>
+
+        <article class="experience-card">
+          <h3>Multilingual Health Q&amp;A Hackathon</h3>
+          <p class="organisation">
+            Deep Learning IndabaX South Africa × Zindi
+          </p>
+
+          <p>
+            Collaborated in a four-person team on a multilingual health
+            question-answering prototype during a two-day hackathon.
+            The team placed sixth on the public leaderboard.
+          </p>
+
+          <p>
+            Worked with a TF-IDF retrieval baseline and a Hugging Face
+            transformer approach, exploring questions in low-resource
+            African languages.
+          </p>
+
+          <ul class="tags" aria-label="Hackathon technologies">
+            <li>Python</li>
+            <li>Hugging Face</li>
+            <li>TF-IDF</li>
+            <li>Teamwork</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="education" class="section">
+      <div class="container">
+        <p class="eyebrow">My foundation</p>
+        <h2>Education and <em>learning.</em></h2>
+
+        <div class="education-grid">
+          <article class="info-card">
+            <h3>Diploma in Information Technology</h3>
+            <p class="organisation">Central University of Technology</p>
+            <p>Software development focus · Expected 2027</p>
+            <p>
+              Selected distinctions: Technical Programming II B (91%)
+              and Software Development I (75%).
+            </p>
+          </article>
+
+          <article class="info-card">
+            <h3>Microsoft Certified: Azure Fundamentals</h3>
+            <p class="organisation">AZ-900</p>
+            <p>
+              Foundational learning in cloud concepts, Azure services,
+              security and governance.
+            </p>
+          </article>
+
+          <article class="info-card">
+            <h3>Additional learning</h3>
+            <ul class="detail-list">
+              <li>Cisco IT Essentials</li>
+              <li>Cisco Introduction to Data Science</li>
+              <li>freeCodeCamp Python Certification</li>
+              <li>Microsoft AI Skills Fest 2026 learning activities</li>
+            </ul>
+          </article>
         </div>
       </div>
-      <form action="https://formspree.io/f/xojblnno" method="POST" class="form">
-        <div class="form-row">
-          <div class="fg">
-            <label for="cn">Full Name</label>
-            <input type="text" id="cn" name="name" placeholder=" " required>
+    </section>
+
+    <section id="contact" class="section section-tinted">
+      <div class="container contact-grid">
+        <div>
+          <p class="eyebrow">Let’s connect</p>
+          <h2>Ready to learn.<br><em>Ready to contribute.</em></h2>
+
+          <p>
+            I’m interested in software development internships and
+            practical feedback from experienced developers.
+          </p>
+
+          <address>
+            <p>Bloemfontein, Free State, South Africa</p>
+            <p>
+              <a href="mailto:andiswambonambi12@gmail.com">
+                andiswambonambi12@gmail.com
+              </a>
+            </p>
+          </address>
+
+          <div class="social-links">
+            <a href="https://www.linkedin.com/in/andiswa-mbonambi">
+              LinkedIn
+            </a>
+            <a href="https://github.com/AndiswaMbonambi08">GitHub</a>
           </div>
-          <div class="fg">
-            <label for="ce">Email</label>
-            <input type="email" id="ce" name="email" placeholder=" " required>
+        </div>
+
+        <form
+          class="contact-form"
+          action="https://formspree.io/f/xojblnno"
+          method="POST"
+        >
+          <div class="field">
+            <label for="contact-name">Full name</label>
+            <input
+              id="contact-name"
+              name="name"
+              type="text"
+              autocomplete="name"
+              required
+              maxlength="150"
+            >
           </div>
-        </div>
-        <div class="fg">
-          <label for="cs">Subject</label>
-          <input type="text" id="cs" name="subject" placeholder=" " required>
-        </div>
-        <div class="fg">
-          <label for="cm">Message</label>
-          <textarea id="cm" name="message" rows="5" placeholder=" " required></textarea>
-        </div>
-        <div id="form-success">Message sent, I'll get back to you as soon as possible!</div>
-        <button class="btn-rose" type="submit" style="width:fit-content;">
-          Send Message
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-            <line x1="22" y1="2" x2="11" y2="13"/>
-            <polygon points="22 2 15 22 11 13 2 9 22 2"/>
-          </svg>
-        </button>
-      </form>
+
+          <div class="field">
+            <label for="contact-email">Email</label>
+            <input
+              id="contact-email"
+              name="email"
+              type="email"
+              autocomplete="email"
+              required
+              maxlength="254"
+            >
+          </div>
+
+          <div class="field">
+            <label for="contact-subject">Subject</label>
+            <input
+              id="contact-subject"
+              name="subject"
+              type="text"
+              required
+              maxlength="200"
+            >
+          </div>
+
+          <div class="field">
+            <label for="contact-message">Message</label>
+            <textarea
+              id="contact-message"
+              name="message"
+              rows="5"
+              required
+              maxlength="5000"
+            ></textarea>
+          </div>
+
+          <button class="button button-primary" type="submit">
+            Send message
+          </button>
+
+          <p class="small-text">
+            This form submits through Formspree. You can also email me directly.
+          </p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>© 2026 Andiswa Mbonambi</p>
+      <a href="#home">Back to top ↑</a>
     </div>
-  </div>
-</section>
-
-<footer>
-  <div class="footer-logo">Andiswa <span>Mbonambi.</span></div>
-  <p>© 2026 · Andiswa · CUT, Free State</p>
-  <div class="footer-links">
-    <a href="#about">About</a>
-    <a href="#certifications">Certs</a>
-    <a href="#projects">Projects</a>
-    <a href="#contact">Contact</a>
-  </div>
-</footer>
-
-<script src="script.js"></script>
+  </footer>
 </body>
 </html>
