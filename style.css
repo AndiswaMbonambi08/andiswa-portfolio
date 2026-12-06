@@ -200,7 +200,13 @@ p {
   color: var(--rose-dark);
 }
 
+.burger-icon { display:flex; flex-direction:column; justify-content:center; gap:5px; width:24px; height:24px; }
+.burger-icon span { display:block; width:24px; height:2px; background:currentColor; transition:transform 180ms ease, opacity 180ms ease; }
+.menu-toggle[aria-expanded="true"] .burger-icon span:nth-child(1) { transform:translateY(7px) rotate(45deg); }
+.menu-toggle[aria-expanded="true"] .burger-icon span:nth-child(2) { opacity:0; }
+.menu-toggle[aria-expanded="true"] .burger-icon span:nth-child(3) { transform:translateY(-7px) rotate(-45deg); }
 .menu-toggle {
+  min-width:44px; min-height:44px; align-items:center; justify-content:center;
   border: 1px solid var(--border);
   border-radius: 8px;
   padding: 7px 14px;
@@ -570,6 +576,9 @@ address {
   .menu-toggle:not([hidden]) {
     display: inline-flex;
   }
+  .nav-links { flex-direction:column; align-items:stretch; max-height:70vh; overflow-y:auto; }
+  .nav-links a { display:block; padding:10px 12px; border-radius:8px; }
+  .nav-links a:hover { background:var(--blush); }
 
   .nav-links {
     width: 100%;
@@ -618,3 +627,6 @@ address {
     transition: none !important;
   }
 }
+
+/* Additional hackathon spacing */
+.hackathon-entry { margin-top: 24px; }

@@ -49,9 +49,10 @@
         type="button"
         aria-expanded="false"
         aria-controls="nav-links"
+        aria-label="Open navigation menu"
         hidden
       >
-        Menu
+        <span class="burger-icon" aria-hidden="true"><span></span><span></span><span></span></span>
       </button>
 
       <ul id="nav-links" class="nav-links">
@@ -59,6 +60,7 @@
         <li><a href="#experience">Experience</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#development">Development</a></li>
+        <li><a href="#volunteering">Volunteering</a></li>
         <li><a href="#education">Education</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
@@ -158,10 +160,6 @@
             </div>
           </dl>
 
-          <p class="small-text">
-            These reflect project and training experience, not a claim
-            of equal proficiency in every technology.
-          </p>
         </aside>
       </div>
     </section>
@@ -180,7 +178,7 @@
             <p class="date">August 2026 – Present</p>
           </div>
 
-          <p class="role-note">Four-month traineeship</p>
+          <p class="role-note">Four-month trainee program</p>
 
           <ul class="detail-list">
             <li>
@@ -401,6 +399,82 @@
             <li>Teamwork</li>
           </ul>
         </article>
+
+        <article id="queers-code-hackathon" class="experience-card hackathon-entry">
+          <h3>Hackathon Participant - Queers Code Mangaung Hackathon</h3>
+          <p class="organisation">
+            Queers Code, in partnership with CUT i-GYM and American Spaces
+          </p>
+          <p class="date">February 2024 · CUT i-GYM, Bloemfontein</p>
+
+          <p>
+            Collaborated in a development team during an intensive coding
+            weekend to conceptualise, design and prototype a software solution.
+          </p>
+
+          <ul class="detail-list">
+            <li>
+              Developed an offline-first rural healthcare chatbot concept
+              for isolated farming communities, focused on symptom triage
+              and queuing doctor appointment requests for later
+              synchronisation when connectivity became available.
+            </li>
+            <li>
+              Used Python and SQLite to structure local data storage
+              for cached messages in low-connectivity environments.
+            </li>
+            <li>
+              Gained experience in rapid prototyping, designing around
+              resource constraints and collaborating under a tight deadline.
+            </li>
+          </ul>
+
+          <ul class="tags" aria-label="Queers Code hackathon technologies">
+            <li>Python</li>
+            <li>SQLite</li>
+            <li>Offline-first prototype</li>
+            <li>Teamwork</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="volunteering" class="section">
+      <div class="container narrow">
+        <p class="eyebrow">Community involvement</p>
+        <h2>Volunteering in <em>tech.</em></h2>
+        <article class="experience-card">
+          <h3>Event Volunteer</h3>
+          <p class="organisation">
+            Cape Town MS Developer User Group (CPTMSDUG)
+          </p>
+          <p class="date">December 2026 · Science and Technology</p>
+
+          <p>
+            Volunteered at .NET Conf 2026 Community Edition South Africa,
+            hosted at the Central University of Technology (CUT) in
+            Bloemfontein, a community event for .NET developers featuring
+            talks on .NET 11, AI and general software topics.
+          </p>
+
+          <ul class="detail-list">
+            <li>
+              Welcomed and registered attendees at check-in, keeping
+              the queue moving during the busy morning rush.
+            </li>
+            <li>
+              Issued attendee badges, lunch tickets and event t-shirts.
+            </li>
+            <li>
+              Supported the organising team throughout the day, directing
+              attendees to session rooms and helping with event logistics.
+            </li>
+            <li>
+              Connected with speakers, fellow volunteers and members
+              of the local .NET community.
+            </li>
+          </ul>
+        </article>
       </div>
     </section>
 
@@ -525,9 +599,6 @@
             Send message
           </button>
 
-          <p class="small-text">
-            This form submits through Formspree. You can also email me directly.
-          </p>
         </form>
       </div>
     </section>

@@ -7,7 +7,7 @@ const mobileQuery = window.matchMedia("(max-width: 760px)");
 if (menuButton && navigationLinks) {
   function setMenuOpen(isOpen) {
     menuButton.setAttribute("aria-expanded", String(isOpen));
-    menuButton.textContent = isOpen ? "Close menu" : "Menu";
+    menuButton.setAttribute("aria-label", isOpen ? "Close navigation menu" : "Open navigation menu");
     navigationLinks.hidden = !isOpen;
   }
 
@@ -19,7 +19,7 @@ if (menuButton && navigationLinks) {
       menuButton.hidden = true;
       navigationLinks.hidden = false;
       menuButton.setAttribute("aria-expanded", "false");
-      menuButton.textContent = "Menu";
+      menuButton.setAttribute("aria-label", "Open navigation menu");
     }
   }
 
